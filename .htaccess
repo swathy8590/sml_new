@@ -1,0 +1,18 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# ------------------------------
+# 1. Redirect www → non-www
+# ------------------------------
+RewriteCond %{HTTP_HOST} ^www\.smiligne\.com$ [NC]
+RewriteRule ^(.*)$ https://smiligne.com/$1 [R=301,L]
+
+# ------------------------------
+# 2. Redirect .../index.php → .../
+#    BUT skip POST requests to avoid losing form data
+# ------------------------------
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.php[\s?] [NC]
+RewriteRule ^(.*/)?index\.php$ /$1 [R=301,L]
+
+</IfModule>

@@ -59,7 +59,6 @@
   <link href="../../assets/css/responsive.css" rel="stylesheet" />
 
   <style>
-    /* recent-blog */
     .recent-blog {
       padding: 40px 0;
       background: #f9f9f9;
@@ -180,6 +179,26 @@
 
     .recent-blog .blog-carousel-wrapper button {
       font-size: 2rem;
+    }
+
+    .recent-blog .owl-nav {
+      display: none !important;
+    }
+
+    @media (max-width: 768px) {
+      .recent-blog .blog-content p {
+        font-size: .8rem;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .recent-blog .blog-content h5 {
+        font-size: 1rem;
+      }
+
+      .recent-blog .blog-content p {
+        font-size: .7rem;
+      }
     }
   </style>
 </head>
@@ -397,129 +416,91 @@
                   </div>
 
                   <!-- Sidebar -->
-                  <div class="col-lg-12 recent-blog">
+                  <section class=" recent-blog">
                     <div class="auto-container pb-10 pt-10">
                       <h2 class="title-animation text-center mb-5">Recent Blogs</h2>
                       <div class="blog-carousel-wrapper d-flex gap-5 align-items-center">
-                        <!-- LEFT BUTTON -->
-                        <button class="carousel-btn prev"
-                          type="button"
-                          data-bs-target="#blogCarousel"
-                          data-bs-slide="prev">
-                          ‹
-                        </button>
-                        <div id="blogCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
 
-                          <!-- Carousel Inner -->
-                          <div class="carousel-inner">
-
-                            <!-- Slide 1 -->
-                            <div class="carousel-item active">
-                              <div class="row g-4">
-                                <!-- Blog 1 -->
-                                <div class="col-lg-4">
-                                  <div class="blog-card">
-                                    <div class="blog-img">
-                                      <img src="../../assets/images/service/01.jpg" alt="">
-                                    </div>
-                                    <div class="blog-content">
-                                      <h5>Braces vs Aligners: Find the Best Fit for You</h5>
-                                      <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
-                                      <a href="https://smiligne.com/blogs/braces-vs-aligners/" class="read-more">Read More</a>
-                                    </div>
-                                  </div>
-                                </div>
-
-                                <!-- Blog 2 -->
-                                <div class="col-lg-4">
-                                  <div class="blog-card">
-                                    <div class="blog-img">
-                                      <img src="../../assets/images/service/02.jpg" alt="">
-                                    </div>
-                                    <div class="blog-content">
-                                      <h5>Implants vs Dentures: Which Is Right for You?</h5>
-                                      <p>Cosmetic dentistry enhances your smile while improving overall dental health...</p>
-                                      <a href="#" class="read-more">Read More</a>
-                                    </div>
-                                  </div>
-                                </div>
-
-                                <!-- Blog 3 -->
-                                <div class="col-lg-4">
-                                  <div class="blog-card">
-                                    <div class="blog-img">
-                                      <img src="../../assets/images/service/03.jpg" alt="">
-                                    </div>
-                                    <div class="blog-content">
-                                      <h5>Dental Implants</h5>
-                                      <p>Dental implants provide a long-lasting and natural-looking solution...</p>
-                                      <a href="#" class="read-more">Read More</a>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
+                        <div class="blog-carousel owl-carousel owl-theme">
+                          <!-- Slide 1 -->
+                          <!-- Blog 1 -->
+                          <div class="blog-card">
+                            <div class="blog-img">
+                              <img src="../../assets/images/service/01.jpg" alt="">
                             </div>
-
-                            <!-- Slide 2 -->
-                            <div class="carousel-item">
-                              <div class="row g-4">
-                                <!-- Blog 4 -->
-                                <div class="col-lg-4">
-                                  <div class="blog-card">
-                                    <div class="blog-img">
-                                      <img src="../../assets/images/service/01.jpg" alt="">
-                                    </div>
-                                    <div class="blog-content">
-                                      <h5>Braces vs Aligners: Find the Best Fit for You</h5>
-                                      <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
-                                      <a href="#" class="read-more">Read More</a>
-                                    </div>
-                                  </div>
-                                </div>
-
-                                <!-- Blog 5 -->
-                                <div class="col-lg-4">
-                                  <div class="blog-card">
-                                    <div class="blog-img">
-                                      <img src="../../assets/images/service/02.jpg" alt="">
-                                    </div>
-                                    <div class="blog-content">
-                                      <h5>Cosmetic Dentistry</h5>
-                                      <p>Cosmetic dentistry enhances your smile while improving overall dental health...</p>
-                                      <a href="#" class="read-more">Read More</a>
-                                    </div>
-                                  </div>
-                                </div>
-
-                                <!-- Blog 6 -->
-                                <div class="col-lg-4">
-                                  <div class="blog-card">
-                                    <div class="blog-img">
-                                      <img src="../../assets/images/service/03.jpg" alt="">
-                                    </div>
-                                    <div class="blog-content">
-                                      <h5>Dental Implants</h5>
-                                      <p>Dental implants provide a long-lasting and natural-looking solution...</p>
-                                      <a href="#" class="read-more">Read More</a>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
+                            <div class="blog-content">
+                              <h5>Braces vs Aligners</h5>
+                              <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
+                              <a href="https://smiligne.com/blogs/braces-vs-aligners/" class="read-more">Read More</a>
                             </div>
+                          </div>
 
+                          <!-- Blog 2 -->
+                          <div class="blog-card">
+                            <div class="blog-img">
+                              <img src="../../assets/images/service/02.jpg" alt="">
+                            </div>
+                            <div class="blog-content">
+                              <h5>Implants vs Dentures</h5>
+                              <p>Cosmetic dentistry enhances your smile while improving overall dental health...</p>
+                              <a href="#" class="read-more">Read More</a>
+                            </div>
+                          </div>
+
+                          <!-- Blog 3 -->
+                          <div class="blog-card">
+                            <div class="blog-img">
+                              <img src="../../assets/images/service/03.jpg" alt="">
+                            </div>
+                            <div class="blog-content">
+                              <h5>Dental Implants</h5>
+                              <p>Dental implants provide a long-lasting and natural-looking solution...</p>
+                              <a href="#" class="read-more">Read More</a>
+                            </div>
+                          </div>
+
+                          <!-- Slide 2 -->
+                          <!-- Blog 4 -->
+                          <div class="blog-card">
+                            <div class="blog-img">
+                              <img src="../../assets/images/service/01.jpg" alt="">
+                            </div>
+                            <div class="blog-content">
+                              <h5>Braces vs Aligners</h5>
+                              <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
+                              <a href="#" class="read-more">Read More</a>
+                            </div>
+                          </div>
+
+                          <!-- Blog 5 -->
+                          <div class="blog-card">
+                            <div class="blog-img">
+                              <img src="../../assets/images/service/02.jpg" alt="">
+                            </div>
+                            <div class="blog-content">
+                              <h5>Cosmetic Dentistry</h5>
+                              <p>Cosmetic dentistry enhances your smile while improving overall dental health...</p>
+                              <a href="#" class="read-more">Read More</a>
+                            </div>
+                          </div>
+
+                          <!-- Blog 6 -->
+                          <div class="blog-card">
+                            <div class="blog-img">
+                              <img src="../../assets/images/service/03.jpg" alt="">
+                            </div>
+                            <div class="blog-content">
+                              <h5>Dental Implants</h5>
+                              <p>Dental implants provide a long-lasting and natural-looking solution...</p>
+                              <a href="#" class="read-more">Read More</a>
+                            </div>
                           </div>
 
                         </div>
-                        <!-- RIGHT BUTTON -->
-                        <button class="carousel-btn next"
-                          type="button"
-                          data-bs-target="#blogCarousel"
-                          data-bs-slide="next">
-                          ›
-                        </button>
+
                       </div>
                     </div>
-                  </div>
+                  </section>
                 </div>
               </div>
             </section>
@@ -675,6 +656,28 @@
   <script src="../../assets/js/particles-config.js"></script>
   <!-- main-js -->
   <script src="../../assets/js/script.js"></script>
+  <script>
+    $('.recent-blog .blog-carousel').owlCarousel({
+      loop: true,
+      margin: 24,
+      nav: false,
+      dots: false,
+      autoplay: true,
+      autoplayTimeout: 3500,
+      smartSpeed: 700,
+      responsive: {
+        0: {
+          items: 1 // Mobile
+        },
+        768: {
+          items: 2 // Tablet
+        },
+        1024: {
+          items: 3 // Desktop
+        }
+      }
+    });
+  </script>
 </body>
 <!-- End of .page_wrapper -->
 

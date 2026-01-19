@@ -84,7 +84,7 @@
       }
 
       .stat-badge {
-         background: rgb(255 255 255 / 27%);
+         background: rgb(255 255 255 / 5%);
          backdrop-filter: blur(8px);
          border: 1px solid rgba(255, 255, 255, 0.35);
          padding: 1rem 1.5rem;
@@ -115,29 +115,33 @@
 
       }
 
-      /* .stat-badge:hover {
-         transform: translateY(-5px);
-         background: rgba(255, 255, 255, 0.15);
-      } */
+      .stat-badge:hover .stat-number {
+         transform: scale(1.05);
+      }
 
       .stat-number {
          font-size: 2rem;
          font-weight: 700;
-         color: #000000;
+         color: var(--title-color);
          font-family: var(--title-font);
+         transition: transform 0.3s ease;
       }
 
       .stat-label {
          font-size: 0.9rem;
          text-align: center;
-         color: var(--title-color);
+         color: #000000;
          font-family: var(--text-font);
       }
 
       .stat-icon {
-         width: 40px;
-         height: 40px;
-         color: #000000;
+         width: 34px;
+         height: 34px;
+         color: var(--title-color);
+      }
+
+      .icon-inner {
+         gap: 0.4rem !important;
       }
 
       img.drsaranya {
@@ -263,6 +267,20 @@
 
          .stats-badges {
             gap: 10px !important;
+         }
+
+         .recent-blog .blog-content p {
+            font-size: .8rem;
+         }
+      }
+
+      @media (max-width: 550px) {
+         .recent-blog .blog-content h5 {
+            font-size: 1rem;
+         }
+
+         .recent-blog .blog-content p {
+            font-size: .7rem;
          }
       }
    </style>
@@ -397,21 +415,23 @@
                         <div class="stats-badges fade-in-element justify-content-md-center justify-content-lg-start">
                            <div class="stats-badges-inner">
                               <div class="stat-badge">
-                                 <span class="stat-number">320+</span>
+                                 <span class="stat-number" data-target="320">0+</span>
                                  <span class="stat-label">Invisalign Cases</span>
                               </div>
                               <div class="stat-badge">
-                                 <span class="stat-number">240+</span>
+
+                                 <span class="stat-number" data-target="240">0+</span>
                                  <span class="stat-label">Completed Cases</span>
                               </div>
                            </div>
                            <div class="stats-badges-inner">
                               <div class="stat-badge">
-                                 <span class="stat-number">10+</span>
-                                 <span class="stat-label">Years experiance</span>
+                                 <span class="stat-number" data-target="10">0+</span>
+
+                                 <span class="stat-label">Years experience</span>
                               </div>
 
-                              <div class="stat-badge">
+                              <div class="stat-badge icon-inner">
                                  <ion-icon name="trophy-outline" class="stat-icon"></ion-icon>
                                  <span class="stat-label">diamond Provider</span>
                               </div>
@@ -683,7 +703,7 @@
                            <img src="assets/images/service/01.jpg" alt="">
                         </div>
                         <div class="blog-content">
-                           <h5>Braces vs Aligners: Find the Best Fit for You</h5>
+                           <h5>Braces vs Aligners</h5>
                            <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
                            <a href="https://smiligne.com/blogs/braces-vs-aligners/" class="read-more">Read More</a>
                         </div>
@@ -695,7 +715,7 @@
                            <img src="assets/images/service/02.jpg" alt="">
                         </div>
                         <div class="blog-content">
-                           <h5>Implants vs Dentures: Which Is Right for You?</h5>
+                           <h5>Implants vs Dentures</h5>
                            <p>Cosmetic dentistry enhances your smile while improving overall dental health...</p>
                            <a href="#" class="read-more">Read More</a>
                         </div>
@@ -720,7 +740,7 @@
                            <img src="assets/images/service/01.jpg" alt="">
                         </div>
                         <div class="blog-content">
-                           <h5>Braces vs Aligners: Find the Best Fit for You</h5>
+                           <h5>Braces vs Aligners</h5>
                            <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
                            <a href="#" class="read-more">Read More</a>
                         </div>
@@ -889,6 +909,55 @@
    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M34BJVXX"
          height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
    <!-- End Google Tag Manager (noscript) -->
+
+   <script>
+      document.addEventListener("DOMContentLoaded", () => {
+         const counters = document.querySelectorAll(".stat-number");
+         const duration = 1500;
+
+         counters.forEach(counter => {
+            let started = false;
+
+            const animate = () => {
+               if (started) return;
+               started = true;
+
+               const target = parseInt(counter.dataset.target, 10);
+               const startTime = performance.now();
+
+               function update(currentTime) {
+                  const elapsed = currentTime - startTime;
+                  const progress = Math.min(Math.max(elapsed / duration, 0), 1);
+
+                  const value = Math.floor(progress * target);
+                  counter.innerText = `${value}+`;
+
+                  if (progress < 1) {
+                     requestAnimationFrame(update);
+                  } else {
+                     counter.innerText = `${target}+`;
+                  }
+               }
+
+               requestAnimationFrame(update);
+            };
+
+            // OPTIONAL: animate only when visible
+            const observer = new IntersectionObserver(entries => {
+               if (entries[0].isIntersecting) {
+                  animate();
+                  observer.disconnect();
+               }
+            }, {
+               threshold: 0.3
+            });
+
+            observer.observe(counter);
+         });
+      });
+   </script>
+
+
 </body>
 <!-- End of .page_wrapper -->
 

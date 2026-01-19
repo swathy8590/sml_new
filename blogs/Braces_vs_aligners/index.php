@@ -397,6 +397,10 @@
             height: 250px !important;
         }
 
+        .why-braces-img {
+            box-shadow: 0 10px 40px rgb(0 0 0 / 18%);
+        }
+
         /* recent-blog */
         .recent-blog {
             padding: 40px 0;
@@ -520,7 +524,8 @@
             font-size: 2rem;
         }
 
-        .recent-blog .owl-nav {
+        .recent-blog .owl-nav.disabled {
+
             display: none !important;
         }
 
@@ -549,6 +554,20 @@
 
             .cta-section h2 {
                 font-size: 1.8rem;
+            }
+
+            .recent-blog .blog-content p {
+                font-size: .8rem;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .recent-blog .blog-content h5 {
+                font-size: 1rem;
+            }
+
+            .recent-blog .blog-content p {
+                font-size: .7rem;
             }
         }
     </style>
@@ -727,8 +746,8 @@
                                             <p class="intro-text">Are you confused about whether braces or aligners are the right choice for your smile? Many people face this same question when they decide to straighten their teeth. Both options work well, but the right choice depends on your dental needs, lifestyle, and comfort.</p>
 
                                             <p class="intro-text">In this blog, we break down Braces vs Aligners in a simple way so you can understand the differences and choose the best option for your smile transformation.</p>
-                                            <div class="row mt-5">
-                                                <div class="col-xl-4 col-lg-12 braces-img"><img src="../../assets/images/resource/braces-img2.jpg" /></div>
+                                            <div class="row mt-5 mb-4">
+                                                <div class="col-xl-4 col-lg-12 braces-img "><img src="../../assets/images/resource/braces-img2.jpg" /></div>
                                                 <div class="col-xl-8 col-lg-12">
                                                     <h2>What Are Braces?</h2>
                                                     <p>Braces are traditional orthodontic devices that help correct crooked teeth, gaps, bite issues, and severe misalignments. There are several types:</p>
@@ -746,13 +765,13 @@
                                                     <h3>Who Should Choose Braces?</h3>
                                                     <p>Braces are ideal for:</p>
                                                     <ul>
-                                                        <li>Complex or severe dental issues</li>
-                                                        <li>Children and teenagers</li>
-                                                        <li>Patients who need strong, consistent correction</li>
+                                                        <li>Complex or severe dental issues that require precise and long-term orthodontic treatment</li>
+                                                        <li>Children and teenagers who are still in their growth and development stage</li>
+                                                        <li>Patients who need strong, consistent correction for proper teeth alignment results</li>
                                                         <li>People who do not mind a visible appliance</li>
                                                     </ul>
                                                 </div>
-                                                <div class="col-xl-5 col-lg-12 braces-img"><img src="../../assets/images/resource/braces-img.jpg" /></div>
+                                                <div class="col-xl-5 col-lg-12 braces-img why-braces-img"><img src="../../assets/images/resource/braces-img.jpg" /></div>
 
                                             </div>
                                             <h2>What Are Aligners?</h2>
@@ -763,9 +782,9 @@
                                                 <div class="col-lg-12 col-xl-7">
                                                     <h3>How Aligners Differ from Braces</h3>
                                                     <ul>
-                                                        <li>Almost invisible</li>
-                                                        <li>Removable while eating, drinking, and brushing</li>
-                                                        <li>More comfortable with no metal parts</li>
+                                                        <li>Almost invisible in appearance, making them a discreet orthodontic option</li>
+                                                        <li>Removable while eating, drinking, and brushing, offering greater daily convenience and flexibility</li>
+                                                        <li>More comfortable to wear with no metal parts, reducing irritation and discomfort</li>
                                                         <li>Requires high patient discipline</li>
                                                     </ul>
                                                 </div>
@@ -946,7 +965,6 @@
                                         </div>
                                     </div>
 
-
                                     <div class="cta-section">
                                         <h2>Ready to Transform Your Smile?</h2>
                                         <p>Choosing between braces and aligners depends on your unique smile goals. Both treatments are effective, but the best choice becomes clear after a professional evaluation.</p>
@@ -955,7 +973,7 @@
                                     </div>
                                 </div>
                                 <!-- Sidebar -->
-                                <section class=" recent-blog">
+                                <section class="recent-blog">
                                     <div class="auto-container pb-10 pt-10">
                                         <h2 class="title-animation text-center mb-5">Recent Blogs</h2>
                                         <div class="blog-carousel-wrapper d-flex gap-5 align-items-center">
@@ -968,7 +986,7 @@
                                                         <img src="../../assets/images/service/01.jpg" alt="">
                                                     </div>
                                                     <div class="blog-content">
-                                                        <h5>Braces vs Aligners: Find the Best Fit for You</h5>
+                                                        <h5>Braces vs Aligners</h5>
                                                         <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
                                                         <a href="https://smiligne.com/blogs/braces-vs-aligners/" class="read-more">Read More</a>
                                                     </div>
@@ -980,7 +998,7 @@
                                                         <img src="../../assets/images/service/02.jpg" alt="">
                                                     </div>
                                                     <div class="blog-content">
-                                                        <h5>Implants vs Dentures: Which Is Right for You?</h5>
+                                                        <h5>Implants vs Dentures</h5>
                                                         <p>Cosmetic dentistry enhances your smile while improving overall dental health...</p>
                                                         <a href="#" class="read-more">Read More</a>
                                                     </div>
@@ -1005,7 +1023,7 @@
                                                         <img src="../../assets/images/service/01.jpg" alt="">
                                                     </div>
                                                     <div class="blog-content">
-                                                        <h5>Braces vs Aligners: Find the Best Fit for You</h5>
+                                                        <h5>Braces vs Aligners</h5>
                                                         <p>Discover modern orthodontic solutions designed to straighten your teeth comfortably...</p>
                                                         <a href="#" class="read-more">Read More</a>
                                                     </div>

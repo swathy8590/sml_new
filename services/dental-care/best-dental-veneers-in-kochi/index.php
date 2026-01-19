@@ -235,6 +235,15 @@
             color: var(--font-color-light);
             font-size: 1.1rem;
             line-height: 1.6;
+            text-align: left;
+        }
+
+        #about h2 {
+            text-align: left;
+        }
+
+        #about a {
+            text-align: left;
         }
 
         .testimonials-section {
@@ -271,8 +280,9 @@
         }
 
         .benefit-item {
+            display: flex;
             background: white;
-            padding: 1.5rem;
+            padding: 1.5rem .5rem;
             border-radius: 10px;
             margin-bottom: 1rem;
             border-left: 4px solid var(--theme-color);
@@ -285,11 +295,11 @@
             box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
         }
 
-        /* .benefit-item i {
+        .benefit-item i {
             color: var(--theme-color);
             font-size: 1.5rem;
             margin-right: 1rem;
-        } */
+        }
 
         #what-are-veneers h2,
         #about h2,
@@ -406,6 +416,28 @@
             color: #333;
         }
 
+        @media (max-width: 990px) {
+            #about img {
+                height: 367px;
+                width: 708px;
+            }
+
+            #about p {
+                font-size: 16px !important;
+                text-align: center;
+            }
+
+            #about h2 {
+                text-align: center;
+            }
+
+            #about .about-section-content {
+                text-align: center !important;
+            }
+
+
+        }
+
         @media (max-width: 768px) {
             .hero-section h1 {
                 font-size: 2rem;
@@ -467,10 +499,9 @@
                 font-size: 1.8rem;
             }
 
-            #about p {
-                font-size: 16px !important;
+            #about img {
+                height: 280px;
             }
-
         }
     </style>
 </head>
@@ -622,8 +653,8 @@
                         <div class="col-lg-6 mb-4 mb-lg-0">
                             <img src="../../../assets/images/service/dental-veneers-dentalcare.png" alt="Smiligne Clinic" class="img-fluid rounded shadow-lg">
                         </div>
-                        <div class="col-lg-6">
-                            <h2 class="section-title-light text-start">Experience the Best Dental Veneers in Kochi at Smiligne</h2>
+                        <div class="col-lg-6 text-left about-section-content">
+                            <h2 class="section-title-light ">Experience the Best Dental Veneers in Kochi at Smiligne</h2>
                             <p class="mt-4">
                                 At Smiligne, our team specializes in delivering the Best Dental Veneers in Kochi, combining modern technology with personalized care. Each veneer is custom-made to match your natural teeth in shape, size, and shade, ensuring long-lasting and natural results.
                             </p>
@@ -646,7 +677,7 @@
                         <div class="col-lg-4 col-md-6 mb-4">
                             <div class="benefit-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <strong>Corrects discoloration, chips, and worn teeth</strong>
+                                <strong>Fixes discoloration, chips,and wear</strong>
                             </div>
                         </div>
                         <div class="col-lg-4 col-md-6 mb-4">
@@ -664,10 +695,10 @@
                         <div class="col-lg-6 col-md-6 mb-4">
                             <div class="benefit-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <strong>Offers long-lasting, stain-resistant results</strong>
+                                <strong>Offers long-lasting, stain-resistant results and durability</strong>
                             </div>
                         </div>
-                        <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="col-lg-6 col-md-12 mb-4">
                             <div class="benefit-item">
                                 <i class="bi bi-check-circle-fill"></i>
                                 <strong>Enhances smile confidence and overall appearance</strong>

@@ -39,6 +39,48 @@
     <link rel="stylesheet" href="../../../assets/css/module-css/cosmetic-dental.css">
     <link rel="stylesheet" href="../../../assets/css/module-css/service-faq.css" />
     <link rel="stylesheet" href="../../../assets/css/module-css/service-cta.css" />
+    <style>
+        .testimonials-section {
+            background: #f8f9fa;
+            padding: 4rem 0;
+        }
+
+        .carousel-container {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .carousel-track {
+            display: flex;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .carousel-slide {
+            flex: 0 0 50%;
+            padding: 10px;
+        }
+
+        .before-after-card {
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .testimonials-section .section-subtitle {
+            color: var(--theme-color);
+        }
+
+        .before-after-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .hero-section {
+            background-image: url('../../../assets/images/service/cosmetic-dental-hero-bg.jpg');
+        }
+    </style>
 </head>
 
 <body>
@@ -435,59 +477,69 @@
                     </div>
                 </section>
 
-                <section id="testimonials" class="testimonials-section py-5">
+                <section class="testimonials-section py-5">
                     <div class="auto-container">
-                        <div class="row">
-                            <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
-                                <h2 class="section-title">Real Smiles, Real Stories</h2>
-                                <h3 class="section-subtitle">Smile Transformations at Smiligne</h3>
-                                <p class="section-content">Our patients' success stories are the true reflection of our passion for
-                                    beautiful smiles. See real-life before-and-after transformations and hear from people who have
-                                    experienced the confidence of a Smiligne smile.</p>
-                            </div>
+                        <div class="text-center mb-5 fade-in-element">
+                            <h2 class="section-title">Real Smiles, Real Stories</h2>
+                            <h3 class="section-subtitle">Smile Transformations at Smiligne</h3>
+                            <p class="section-content">Our patients' success stories are the true reflection of our passion for
+                                beautiful smiles. See real-life before-and-after transformations and hear from people who have
+                                experienced the confidence of a Smiligne smile.</p>
                         </div>
-                        <div class="row justify-content-center">
-                            <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
-                                <div class="testimonial-card classy">
-                                    <div class="before-after-img">
-                                        <img src="../../../assets/images/transformation/anjali.png" alt="Best Cosmetic Dental Clinic in Kochi">
+
+                        <div class="carousel-wrapper fade-in-element position-relative">
+                            <div class="carousel-container overflow-hidden">
+                                <div class="carousel-track d-flex transition-all">
+                                    <!-- Slide 1 -->
+                                    <div class="carousel-slide">
+                                        <div class="before-after-card">
+                                            <div class="before-after-image">
+                                                <img src="../../../assets/images/transformation/anjali.png" alt="Patient 1" class="img-fluid" />
+                                            </div>
+                                        </div>
                                     </div>
-                                    <div class="testimonial-content">
-                                        <p>"The transformation exceeded my expectations. Dr. Saranya and the team were professional and caring throughout."</p>
-                                        <span>- Anjali</span>
+                                    <!-- Slide 2 -->
+                                    <div class="carousel-slide">
+                                        <div class="before-after-card">
+                                            <div class="before-after-image">
+                                                <img src="../../../assets/images/transformation/transformation-veneers.png  " alt="Patient 2" class="img-fluid" />
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Slide 3 -->
+                                    <div class="carousel-slide">
+                                        <div class="before-after-card">
+                                            <div class="before-after-image">
+                                                <img src="../../../assets/images/transformation/mary.png" alt="Patient 2" class="img-fluid" />
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 4 -->
+                                    <div class="carousel-slide">
+                                        <div class="before-after-card">
+                                            <div class="before-after-image">
+                                                <img src="../../../assets/images/transformation/vivek.png" alt="Patient 3" class="img-fluid" />
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 5 -->
+                                    <div class="carousel-slide">
+                                        <div class="before-after-card">
+                                            <div class="before-after-image">
+                                                <img src="../../../assets/images/transformation/anjali.png" alt="Patient 4" class="img-fluid" />
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-
-                            <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
-                                <div class="testimonial-card classy">
-                                    <div class="before-after-img">
-                                        <img src="../../../assets/images/transformation/mary.png" alt="Best Cosmetic Dental Clinic in Kochi">
-                                    </div>
-                                    <div class="testimonial-content">
-                                        <p>"I finally have the confidence to smile! The entire process was comfortable and the results are amazing."</p>
-                                        <span>- Mary</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
-                                <div class="testimonial-card classy">
-                                    <div class="before-after-img">
-                                        <img src="../../../assets/images/transformation/vivek.png " alt="Before and After">
-                                    </div>
-                                    <div class="testimonial-content">
-                                        <p>"Best decision I ever made! My smile looks natural and beautiful.Thank you Smiligne!"</p>
-                                        <span>- Vivek</span>
-                                    </div>
-                                </div>
-                            </div>
-
+                            <!-- ✅ Removed arrow buttons -->
                         </div>
-                        <div class="text-center mt-4" data-aos="fade-up">
-                            <a href="https://smiligne.com/transformation"> <button class="btn btn-primary btn-lg">View More Transformations</button></a
-                                </div>
+                        <div class="text-center mt-3 ">
+                            <a href="https://smiligne.com/transformation"> <button class="btn btn-primary mt-3 rounded"> View Transformations</button></a>
                         </div>
+                    </div>
                 </section>
 
                 <section class="faq-section py-5">

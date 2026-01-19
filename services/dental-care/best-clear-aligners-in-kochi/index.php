@@ -868,7 +868,7 @@
                     <!-- Related Videos Section -->
                     <div class="related-videos-section mt-5 pt-4">
                         <div class="text-center mb-4">
-                            <h3 class="section-title-light text-start">Related Videos</h3>
+                            <h3 class="section-title-light text-center">Related Videos</h3>
                         </div>
 
                         <div class="row justify-content-center">
